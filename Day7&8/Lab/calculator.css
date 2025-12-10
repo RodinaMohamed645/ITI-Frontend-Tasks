@@ -1,0 +1,35 @@
+#calculator
+{
+  border: 9px outset gray;
+  width: 260px;
+  height: 160px;
+}
+input[type="button"]
+{
+    height:20px;
+    width: 60px;
+    
+    
+}
+input[type="text"]
+{
+    width: 180px
+}
+div
+{
+    margin-top: 5px;
+} 
+.firstcol
+{
+    margin-left: 4px;
+}
+#title
+{
+    text-align: center;
+    background-color: gray;
+    width: 250px;
+    margin-left: 4px;
+    color: azure;
+    padding-top: 4px;
+    padding-bottom: 4px;
+}

@@ -1,0 +1,119 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="page1_2.css">
+</head>
+
+<body>
+    <form action="Login.html">
+    <table border="1px">
+        <tr>
+            <td><label>First Name</label></td>
+            <td colspan="2"><input type="text" placeholder="Enter your first Name"> </td>
+
+        </tr>
+        <tr>
+            <td><label>Last Name</label></td>
+            <td colspan="2"><input type="text" placeholder="Enter your last Name"></td>
+
+        </tr>
+        <tr>
+            <td><label>Email</label></td>
+            <td colspan="2"><input type="email" placeholder="Enter your Email"></td>
+
+        </tr>
+        <tr>
+            <td><label>Password</label></td>
+            <td colspan="2"> <input type="password" placeholder="Enter your password"></td>
+
+        </tr>
+        <tr>
+            <td rowspan="2"><label>Gender</label></td>
+            <td colspan="2"><input type="radio" id="Male" name="Gender" value="Male">
+                <label for="Male">Male</label>
+            </td>
+
+        </tr>
+        <tr>
+
+            <td colspan="2"><input type="radio" id="Female" name="Gender" value="Female">
+                <label for="Female">Female</label>
+            </td>
+
+        </tr>
+
+        <tr>
+            <td><label name="Country " for="Country">Country:</label></td>
+            <td colspan="2">
+
+
+                <select id="Country" >
+                    <option value="Egypt">Egypt</option>
+                    <option value="Amirca">Amirca</option>
+                    <option value="Cairo">Cairo</option>
+                    <option value="Yaman">Yaman</option>
+                </select>
+            </td>
+
+        </tr>
+        <tr>
+            <td><label for="birthday" name="birthday">Birthday:</label></td>
+            <td colspan="2"><input type="date" id="birthday" name="birthday"></td>
+
+        </tr>
+        <tr id="Interests">
+            <td colspan="3" >
+                <p >Interests</p>
+            </td>
+
+        </tr>
+        <tr class="checkboxRow">
+            <td><input type="checkbox" id="sports" name="Interests" value="Sports">
+                <label for="sports"> Sports</label>
+            </td>
+            <td><input type="checkbox" id="Music" name="Interests" value="Music">
+                <label for="Music"> Music</label>
+            </td>
+            <td><input type="checkbox" id="Fashion" name="Interests" value="Fashion">
+                <label for="Fashion"> Fashion</label>
+            </td>
+        </tr>
+        <tr class="checkboxRow">
+            <td><input type="checkbox" id="Reading" name="Interests" value="Reading">
+                <label for="Reading"> Reading</label>
+            </td>
+            <td><input type="checkbox" id="Shopping" name="Interests" value="Shopping">
+                <label for="Shopping"> Shopping</label>
+            </td>
+            <td><input type="checkbox" id="Movies" name="Interests" value="Movies">
+                <label for="Movies">Movies</label>
+            </td>
+        </tr>
+        <tr id ="Bio">
+            <td colspan="3">Bio</td>
+            
+        </tr>
+        <tr rowspan="4">
+            <td colspan="3"><textarea rows="5" cols="70" ></textarea></td>
+            
+        </tr>
+       
+        <tr id="buttonRow">
+           
+            <td colspan="3">
+                <input type="reset"value="Clear">
+                <input type="submit" value="Register">
+            </td>
+        </tr>
+
+    </table>
+    </form>
+</body>
+
+</html>

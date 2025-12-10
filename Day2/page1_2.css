@@ -1,0 +1,56 @@
+*
+{
+    background-color: #f0f8ff;
+}
+table 
+{
+   margin-right: auto;
+   margin-left: auto;
+   width:30%;
+}
+tr
+{
+    height: 50px;
+    border: 0px;
+}
+
+input[type="text"],input[type="email"],input[type="password"],input[name="birthday"],select
+{
+    
+   width: 80%;
+   display: block;
+   margin-left: auto;
+   margin-right: auto;
+}
+input[name="Gender"]
+{
+    margin-left: 35px;
+}
+#Interests p,#Bio
+{
+    text-align: center;
+    text-decoration: underline;
+}
+.checkboxRow
+{
+     text-align: center;
+}
+textarea
+{   display: block;
+    margin: auto;
+    width:80%;
+    height: 80%;
+}
+button 
+{
+    height:50px;
+    width:70px;
+}
+#buttonRow 
+{    text-align: center;   
+    
+}
+button[type="reset"] 
+{
+   margin-left: 40px; 
+}
